@@ -8,7 +8,6 @@ Copyright (C) 2019 - 2021 Benjamin Schilling
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
-
 import 'package:congress_fahrplan/model/fahrplan.dart';
 import 'package:congress_fahrplan/model/favorited_talks.dart';
 import 'package:congress_fahrplan/model/settings.dart';

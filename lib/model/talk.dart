@@ -8,7 +8,7 @@ Copyright (C) 2019 - 2021 Benjamin Schilling
 import 'package:congress_fahrplan/main.dart';
 import 'package:congress_fahrplan/model/person.dart';
 import 'package:congress_fahrplan/provider/favorite_provider.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:provider/provider.dart';
@@ -50,7 +50,7 @@ abstract class Talk extends StatelessWidget {
       this.doNotStream,
       this.day});
 
-  factory Talk.fromJson(var json, String room) {
+  factory Talk.fromJson(json, String room) {
     return Talk(
       id: json['id'] != null ? json['id'] : 0,
       title: json['title'] != null ? json['title'] : "",
@@ -76,7 +76,7 @@ abstract class Talk extends StatelessWidget {
 
   get favorite => null;
 
-  static List<Person> jsonToPersonList(var json) {
+  static List<Person> jsonToPersonList(json) {
     List<Person> persons = [];
     for (var j in json) {
       persons.add(Person.fromJson(j));

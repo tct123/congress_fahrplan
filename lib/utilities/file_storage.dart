@@ -7,7 +7,6 @@ Copyright (C) 2019 - 2021 Benjamin Schilling
 
 import 'dart:async';
 import 'dart:io';
-
 import 'package:path_provider/path_provider.dart';
 
 class FileStorage {

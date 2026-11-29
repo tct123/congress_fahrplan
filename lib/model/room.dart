@@ -6,7 +6,7 @@ Copyright (C) 2019 - 2021 Benjamin Schilling
 */
 
 import 'package:congress_fahrplan/model/talk.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Room extends StatelessWidget {
   final String? name;
@@ -20,11 +20,11 @@ class Room extends StatelessWidget {
     this.talks,
   });
 
-  factory Room.fromJson(var json, String name, DateTime day) {
+  factory Room.fromJson(json, String name, DateTime day) {
     return Room(name: name, talks: jsonToTalkList(json, name, day));
   }
 
-  static List<Talk> jsonToTalkList(var json, String name, DateTime day) {
+  static List<Talk> jsonToTalkList(json, String name, DateTime day) {
     List<Talk> talkList = [];
     for (var j in json) {
       Talk t = Talk.fromJson(j, name);

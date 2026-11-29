@@ -41,6 +41,7 @@ dependencies:
   mobile_scanner: ^7.1.4
   qr_flutter: ^4.1.0
   dropdown_button2: ^2.3.9
+  material_ui: ^1.11.1
 
 dev_dependencies:
   flutter_test:

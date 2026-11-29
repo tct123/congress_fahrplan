@@ -6,7 +6,7 @@ Copyright (C) 2019 - 2021 Benjamin Schilling
 */
 
 import 'package:congress_fahrplan/model/day.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:intl/intl.dart';
 
 class Conference {
@@ -29,7 +29,7 @@ class Conference {
     this.namesOfRooms,
   });
 
-  factory Conference.fromJson(var json) {
+  factory Conference.fromJson(json) {
     Conference c = Conference(
       acronym: json['acronym'],
       title: json['title'],
@@ -47,7 +47,7 @@ class Conference {
     return c;
   }
 
-  static List<Day> jsonToDayList(var json) {
+  static List<Day> jsonToDayList(json) {
     List<Day> days = [];
     for (var j in json) {
       Day d = Day.fromJson(j);

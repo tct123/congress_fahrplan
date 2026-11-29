@@ -4,7 +4,7 @@ class Person {
 
   Person({this.id, this.publicName});
 
-  factory Person.fromJson(var json) {
+  factory Person.fromJson(json) {
     return Person(
       id: json['id'] != null ? '${json['id']}' : '',
       publicName: json['name'] != null ? json['name'] : '',

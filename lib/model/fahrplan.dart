@@ -9,7 +9,7 @@ import 'package:congress_fahrplan/model/favorited_talks.dart';
 import 'package:congress_fahrplan/model/settings.dart';
 import 'package:congress_fahrplan/model/talk.dart';
 import 'package:congress_fahrplan/widgets/fahrplan_drawer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:page_view_indicators/linear_progress_page_indicator.dart';
 
 import 'conference.dart';
@@ -54,7 +54,7 @@ class Fahrplan {
     this.fetchMessage,
   });
 
-  factory Fahrplan.fromJson(var json, FavoritedTalks favTalks,
+  factory Fahrplan.fromJson(json, FavoritedTalks favTalks,
       Settings settings, FahrplanFetchState fetchState) {
     return Fahrplan(
       version: json['version'],

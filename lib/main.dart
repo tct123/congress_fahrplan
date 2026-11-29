@@ -8,7 +8,7 @@ Copyright (C) 2019 -2021 Benjamin Schilling
 import 'package:congress_fahrplan/model/fahrplan.dart';
 import 'package:congress_fahrplan/provider/favorite_provider.dart';
 import 'package:congress_fahrplan/widgets/all_talks.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 void main() {

@@ -1,7 +1,7 @@
 import 'package:congress_fahrplan/model/fahrplan.dart';
 import 'package:congress_fahrplan/model/room.dart';
 import 'package:congress_fahrplan/widgets/fahrplan_drawer.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DayLayout extends StatefulWidget {
   final Fahrplan? fahrplan;

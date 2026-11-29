@@ -12,7 +12,7 @@ import 'package:congress_fahrplan/model/day.dart';
 import 'package:congress_fahrplan/provider/favorite_provider.dart';
 import 'package:congress_fahrplan/model/talk.dart';
 import 'package:device_calendar/device_calendar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:timezone/data/latest.dart' as tz;
 
 class SyncCalendar extends StatelessWidget {

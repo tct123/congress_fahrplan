@@ -17,7 +17,7 @@ class Day {
 
   Day({this.index, this.date, this.rooms, this.talks});
 
-  factory Day.fromJson(var json) {
+  factory Day.fromJson(json) {
     return Day(
         index: json['index'],
         date: DateTime.parse(json['date']),
@@ -34,7 +34,7 @@ class Day {
     return roomList;
   }
 
-  static List<Talk> jsonToTalkList(var json, DateTime day) {
+  static List<Talk> jsonToTalkList(json, DateTime day) {
     List<Talk> talkList = [];
     List<String> roomNames = new List<String>.from(json.keys);
     for (var rn in roomNames) {

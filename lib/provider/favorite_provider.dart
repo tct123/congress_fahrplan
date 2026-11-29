@@ -11,7 +11,7 @@ import 'package:congress_fahrplan/model/day.dart';
 import 'package:congress_fahrplan/model/fahrplan.dart';
 import 'package:congress_fahrplan/model/talk.dart';
 import 'package:congress_fahrplan/utilities/fahrplan_fetcher.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 
 class FavoriteProvider extends ChangeNotifier {
